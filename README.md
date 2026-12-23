@@ -22,4 +22,4 @@ Con dominio propio `robots.txt` empieza a funcionar: en `luzzzen.github.io/dinte
 
 ## Después de cada cambio
 
-Los CSS y JS se cargan con un número de versión (`style.css?v=20261119b`). Al subir cambios, buscá y reemplazá ese número en todo el proyecto por uno nuevo (por ejemplo, la fecha del día): así los navegadores bajan los archivos nuevos en vez de usar los que tenían guardados.
+Los CSS y JS se cargan con un número de versión (`style.css?v=20261223`). Al subir cambios, buscá y reemplazá ese número en todo el proyecto por uno nuevo (por ejemplo, la fecha del día): así los navegadores bajan los archivos nuevos en vez de usar los que tenían guardados.
